@@ -1,5 +1,3 @@
-package src.main.java;
-
 /*
  * A standard generic Pair<X,Y>, with getters, hashCode, equals, and toString well implemented. 
  */
